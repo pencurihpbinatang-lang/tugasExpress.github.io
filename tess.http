@@ -1,0 +1,34 @@
+### GET semua bunga
+GET http://localhost:3000/bunga
+
+###
+
+### POST tambah bunga
+POST http://localhost:3000/bunga
+Content-Type: application/json
+
+{
+  "nama": "Melati",
+  "umur": "2 tahun"
+}
+
+###
+
+### GET bunga berdasarkan ID
+GET http://localhost:3000/bunga/1
+
+###
+
+### UPDATE bunga
+PUT http://localhost:3000/bunga/1
+Content-Type: application/json
+
+{
+  "nama": "Mawar Merah",
+  "umur": "3 tahun"
+}
+
+###
+
+### DELETE bunga
+DELETE http://localhost:3000/bunga/1
